@@ -1,0 +1,584 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bai Jamjuree", sans-serif;
+}
+/* body{
+  
+} */
+.conatiner{  background-image: url("/images/bg-header-desktop.png");
+    background-repeat: no-repeat;
+    /* border: 2px solid red; */
+    width: 90%;
+    /* padding: 20px; */
+    margin: auto;
+}
+.logo{
+    /* border: 2px solid green; */
+    /* padding: 20px; */
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.cop{
+    display: flex;
+    justify-content: center;
+}
+.logo img{
+    width: 5%;
+    margin-bottom: 10px;
+}
+.very{
+    /* border: 2px solid blue; */
+    /* padding: 20px; */
+    width: 100%;
+    /* margin: 10px; */
+}
+.hist h1{
+    font-size: 18px;
+    color: hsl(210, 10%, 33%);
+    margin-bottom: 5px;
+}
+.hist p{
+    font-size: 16px;
+    width: 50%;
+    margin: auto;
+    color: hsl(201, 11%, 66%);
+    margin-bottom: 10px;
+}
+.bot{
+    display: flex;
+}
+.bot button{
+    padding: 8px;
+    border: none;
+}
+.load button{
+    background-color: hsl(171, 66%, 44%);
+    width: 30%;
+    font-size: 11px;
+    color: #fff;
+    box-shadow: 0 1px 3px 0 hsl(171, 66%, 44%,);
+    border-radius: 15px;
+}
+.load button:hover{
+    cursor: pointer;
+    background-color: hsla(171, 66%, 44%, 0.9);
+}
+.down button{
+    background-color: hsl(233, 100%, 69%);
+    width: 30%;
+    font-size: 11px;
+    color: #fff;
+    box-shadow: 0 1px 3px 0 hsl(233, 100%, 69%);
+    border-radius: 15px;
+}
+.down button:hover{
+    cursor: pointer;
+    background-color: hsla(233, 100%, 69%, 0.9);
+}
+.down{
+    margin-left: 10px;
+}
+.load{
+    display: flex;
+    justify-content: right;
+}
+.ios{
+    /* border: 2px solid orangered; */
+    /* padding: 20px; */
+    display: flex;
+    /* justify-content: center; */
+    width: 100%;
+}
+.keep{
+    /* border: 2px solid brown; */
+    /* padding: 20px; */
+    text-align: center;
+    margin-bottom: 15px;
+}
+.keep h1{
+    font-size: 20px;
+    color: hsl(210, 10%, 33%);
+    margin-bottom: 10px;
+}
+.keep p {
+    font-size: 14.5px;
+    width: 50%;
+    margin: auto;
+    color: hsl(201, 11%, 66%);
+}
+.tele{
+    /* border: 2px solid rebeccapurple; */
+    /* padding: 20px; */
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.app{
+    /* border: 2px solid royalblue; */
+    /* padding: 20px; */
+    width: 100%;
+}
+.app img{
+    width: 100%;
+}
+.quick{
+    /* border: 2px solid royalblue; */
+    /* padding: 20px; */
+    padding-left: 20px;
+    width: 100%;
+    padding-top: 20px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+.search{
+    /* border: 2px solid gold; */
+    /* padding: 20px; */
+    width: 80%;
+    margin: 10px;
+}
+.search h1{
+    font-size: 18px;
+    color: hsl(210, 10%, 33%);
+    margin-bottom: 5px;
+}
+.search p{
+    font-size: 10px;
+    width: 50%;
+    color: hsl(201, 11%, 66%);
+}
+.access{
+    /* border: 2px solid wheat; */
+    text-align: center;
+    margin-bottom: 20px;
+}
+.access h1{
+    font-size: 18px;
+    color: hsl(210, 10%, 33%);
+    margin-bottom: 10px;
+}
+.access p{
+    font-size: 14px;
+    width: 50%;
+    margin: auto;
+    color: hsl(201, 11%, 66%);
+}
+.like{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+}
+.work{
+    /* border: 2px solid teal; */
+    text-align: center;
+    margin-bottom: 20px;
+}
+.work h1{
+    font-size: 18px;
+    color: hsl(210, 10%, 33%);
+}
+.work p{
+    font-size: 10px;
+    color: hsl(201, 11%, 66%);
+}
+.list{
+    /* border: 2px solid black; */
+    /* padding: 20px; */
+    display: flex;
+    margin-bottom: 20px;
+}
+.plan{
+    width: 100%;
+    /* margin: 10px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 2px solid yellow; */
+    text-align: center;
+    /* padding: 20px; */
+}
+.plan img{
+    width: 15%;
+    margin-bottom: 20px;
+}
+.plan h1{
+    font-size: 18px;
+    color: hsl(210, 10%, 33%);
+    margin-bottom: 10px;
+}
+.plan p{
+    font-size: 9px;
+    width: 50%;
+    color: hsl(201, 11%, 66%);
+}
+.ibm{
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.clip{
+    /* border: 2px solid orange; */
+    margin-bottom: 50px;
+    /* padding: 20px; */
+}
+.board{
+    /* border: 2px solid black; */
+    /* padding: 20px; */
+    margin-bottom: 15px;
+    text-align: center;
+}
+.board h1{
+    font-size: 18px;
+    color: hsl(210, 10%, 33%);
+}
+.board p{
+    font-size: 14px;
+    color: hsl(201, 11%, 66%);
+    width: 50%;
+    margin: auto;
+}
+footer{
+    /* border: 2px solid green; */
+    /* padding: 20px; */
+    background-color: hsla(201, 11%, 66%, 0.3);
+    display: flex;
+    justify-content: space-between;
+}
+.contact{
+    /* border: 2px solid black; */
+    /* padding: 20px; */
+    padding-top: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    /* margin: 10px; */
+}
+.kit{
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    justify-content: center;
+}
+.kit img{
+    width: 30%;
+}
+.book{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+.face{
+    /* border: 2px solid red; */
+    width: 15%;
+    /* padding: 20px; */
+}
+a{
+    text-decoration: none;
+    color: hsl(210, 10%, 33%);
+}
+a:hover{
+    color: hsl(171, 66%, 44%);
+}
+svg{
+    fill: hsl(210, 10%, 33%);
+}
+svg:hover{
+    fill: hsl(171, 66%, 44%);
+}
+
+    /* media */
+ @media screen and (max-width: 500px) {
+body{
+    background-repeat: no-repeat;
+}
+.conatiner{
+    background-image: url("/images/bg-header-mobile.png");
+    /* border: 2px solid red; */
+    background-size: 100%;
+    width: 100%;
+    /* border: 2px solid red; */
+    /* padding: 20px; */
+    margin: auto;
+}
+.conatiner > div{
+    /* border: 2px solid gold; */
+    width: 94%;
+    margin: 10px auto;
+}
+h1, p{
+    /* border: 2px solid #000; */
+    width: 95%;
+}
+.logo{
+    /* border: 2px solid green; */
+    margin-bottom: 100px;
+    width: 100%;
+}
+.cop{
+    padding-top: 30px;
+    margin-bottom: 20px;
+}
+.logo img{
+    width: 20%;
+}
+.hist h1{
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.hist p{
+    font-size: 11.5px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+.bot{
+    /* border: 2px solid; */
+    width: 100%;
+    /* margin: 10px; */
+    display: flex;
+    flex-direction: column;
+}
+.bot button{
+    padding: 15px;
+    border: none;
+}
+.load button{
+    width: 80%;
+    font-size: 15px;
+    border-radius: 50px;
+}
+.down button{
+    width: 80%;
+    font-size: 15px;
+    border-radius: 50px;
+}
+.down{
+    margin: 0;
+}
+.load{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.ios{
+    justify-content: center;
+}
+.keep{
+    /* border: 2px solid brown; */
+    margin-bottom: 50px;
+}
+.keep h1{
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 10px;
+}
+.keep p {
+    font-size: 11px;
+    width: 70%;
+    margin: auto;
+}
+.tele{
+    /* border: 2px solid rebeccapurple; */
+    flex-direction: column;
+    margin-bottom: 100px;
+}
+.app{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.app img{
+    width: 90%;
+}
+.quick{
+    /* border: 2px solid royalblue; */
+    text-align: center;
+}
+.search{
+    /* border: 2px solid gold; */
+    width: 100%;
+}
+.search h1{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.search p{
+    font-size: 11px;
+    width: 70%;
+    margin: auto;
+}
+.access{
+    /* border: 2px solid wheat; */
+    text-align: center;
+    margin-bottom: 50px;
+}
+.access h1{
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.access p{
+    font-size: 11px;
+    width: 70%;
+    margin: auto;
+}
+.like{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+}
+.like img{
+    width: 90%;
+}
+.work{
+    /* border: 2px solid teal; */
+    text-align: center;
+    margin-bottom: 50px;
+}
+.work h1{
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.work p{
+    font-size: 12px;
+    width: 70%;
+    margin: auto;
+    color: hsl(201, 11%, 66%);
+}
+.list{
+    /* border: 2px solid black; */
+    flex-direction: column;
+}
+.plan{
+    width: 100%;
+    margin-bottom: 30px;
+    /* margin: 10px; */
+}
+.plan img{
+    width: 10%;
+    margin-bottom: 20px;
+}
+.plan h1{
+    font-size: 20px;
+    color: hsl(210, 10%, 33%);
+    margin-bottom: 10px;
+}
+.plan p{
+    font-size: 11px;
+    width: 70%;
+    color: hsl(201, 11%, 66%);
+}
+.ibm{
+    /* border: 2px solid red; */
+    flex-direction: column;
+}
+.ibm img{
+    width: 30%;
+}
+.soft{
+    display: flex;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+.clip{
+    /* border: 2px solid orange; */
+    margin-bottom: 50px;
+    /* padding: 20px; */
+}
+.board{
+    /* border: 2px solid black; */
+    /* padding: 20px; */
+    margin-bottom: 50px;
+    text-align: center;
+}
+.board h1{
+    font-size: 20px;
+    width: 70%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+.board p{
+    font-size: 11.5px;
+    color: hsl(201, 11%, 66%);
+    width: 70%;
+    margin: auto;
+}
+footer{
+    /* border: 2px solid green; */
+    /* padding: 20px; */
+    flex-direction: column;
+}
+.contact{
+    /* border: 2px solid black; */
+    /* padding: 20px; */
+    padding-top: 10px;
+    width: 100%;
+    /* margin-bottom: 5px; */
+    /* margin: 10px; */
+}
+.kit{
+    /* border: 2px solid; */
+    padding-top: 20px;
+    margin-bottom: 10px;
+}
+.kit img{
+    width: 15%;
+}
+.book{
+    /* border: 2px solid; */
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+}
+a{
+    margin-bottom: 10px;
+}
+svg{
+    fill: hsl(210, 10%, 33%);
+}
+ }   
+
+@media screen and (min-width: 501px) and (max-width: 800px) {
+.conatiner{
+    /* border: 2px solid red; */
+    width: 100%;
+    /* padding: 20px; */
+    margin: auto;
+}
+.like{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+}
+.like img{
+    width: 90%;
+}
+
+.ibm img{
+    width: 80%;
+}
+.soft{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+ }
